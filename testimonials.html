@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kenyan student success stories — read how 500+ students made it to Romanian universities with our help." />
+  <title>Testimonials | Study in Romania</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .video-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 16/9;
+      background-size: cover;
+      background-position: center;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      transition: all var(--t-base);
+    }
+    .video-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); }
+    .video-card::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(10,42,102,0.2), rgba(10,42,102,0.7));
+    }
+    .video-play {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 70px; height: 70px; border-radius: 50%;
+      background: rgba(255,255,255,0.95);
+      color: var(--color-primary);
+      display: grid; place-items: center;
+      font-size: 1.5rem;
+      z-index: 2;
+      transition: all var(--t-base);
+      padding-left: 6px;
+    }
+    .video-card:hover .video-play { transform: translate(-50%, -50%) scale(1.1); background: var(--color-accent); }
+    .video-meta {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      padding: 1.4rem; color: var(--color-white); z-index: 2;
+    }
+    .video-meta h3 { color: var(--color-white); margin-bottom: 0.3rem; font-size: 1.15rem; }
+    .video-meta p { color: rgba(255,255,255,0.85); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+
+  <div class="page-loader"><div class="loader-spinner"></div></div>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark"></span>
+        <span class="logo-text"><span>Study in Romania</span><span>Consultancy</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="universities.html">Universities</a>
+        <a href="services.html">Services</a><a href="process.html">Process</a><a href="student-life.html">Student Life</a>
+        <a href="testimonials.html">Testimonials</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Apply Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span class="breadcrumb-sep">/</span><span>Testimonials</span></div>
+      <h1>Real stories. Real students. Real outcomes.</h1>
+      <p>Meet some of the 500+ Kenyan students we've helped place — and read how they made it from KCSE results to European universities.</p>
+    </div>
+  </section>
+
+  <!-- Featured Slider -->
+  <section class="section-light">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-eyebrow">Featured Stories</span>
+        <h2 class="section-title">In their <span class="accent">own words</span></h2>
+      </div>
+
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track">
+          <div class="testimonial-card"><div class="testimonial-inner">
+            <p class="testimonial-quote">From KCSE results day to Bucharest in 6 months. The team handled every form, every translation, every embassy call. I'm now in my second year of Medicine.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background-image:url('wanjirukamau.png');"></div>
+              <div>
+                <div class="testimonial-name">Wanjiru Kamau</div>
+                <div class="testimonial-role">Medicine · Carol Davila University</div>
+                <div class="testimonial-rating">★★★★★</div>
+              </div>
+            </div>
+          </div></div>
+          <div class="testimonial-card"><div class="testimonial-inner">
+            <p class="testimonial-quote">I was rejected by two UK universities, then found Study in Romania. They got me a partial scholarship at Politehnica. Best decision my family ever made.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background-image:url('brianotieno.png');"></div>
+              <div>
+                <div class="testimonial-name">Brian Otieno</div>
+                <div class="testimonial-role">Computer Engineering · Politehnica Bucharest</div>
+                <div class="testimonial-rating">★★★★★</div>
+              </div>
+            </div>
+          </div></div>
+          <div class="testimonial-card"><div class="testimonial-inner">
+            <p class="testimonial-quote">My parents were anxious about sending me abroad. The team walked them through every step. Today they tell other parents about Study in Romania.</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar" style="background-image:url('faithnjeri.png');"></div>
+              <div>
+                <div class="testimonial-name">Faith Njeri</div>
+                <div class="testimonial-role">Business Administration · Babeș-Bolyai</div>
+                <div class="testimonial-rating">★★★★★</div>
+              </div>
+            </div>
+          </div></div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn slider-prev" aria-label="Previous">‹</button>
+          <div class="slider-dots"></div>
+          <button class="slider-btn slider-next" aria-label="Next">›</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- More Written Testimonials -->
+  <section class="section-light">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-eyebrow">More Stories</span>
+        <h2 class="section-title">More <span class="accent">happy graduates</span></h2>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card reveal">
+          <div class="testimonial-rating" style="color:var(--color-accent);">★★★★★</div>
+          <p style="margin-top:0.8rem;font-style:italic;">"I was sceptical at first about studying in Eastern Europe. Now I'm completing my second year and could not be happier. The community is small, but very welcoming."</p>
+          <div style="margin-top:1.4rem;display:flex;gap:1rem;align-items:center;">
+            <div class="testimonial-avatar" style="background-image:url('wanjiruKamau.png');"></div>
+            <div>
+              <div class="testimonial-name">Kevin Wachira</div>
+              <div class="testimonial-role">Pharmacy · UMF Iași</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal reveal-delay-1">
+          <div class="testimonial-rating" style="color:var(--color-accent);">★★★★★</div>
+          <p style="margin-top:0.8rem;font-style:italic;">"The visa application would have been a nightmare alone. The team prepared every document and even coached me through the embassy interview. Approved first try."</p>
+          <div style="margin-top:1.4rem;display:flex;gap:1rem;align-items:center;">
+            <div class="testimonial-avatar" style="background-image:url('lucywambua.png');"></div>
+            <div>
+              <div class="testimonial-name">Lucy Wambua</div>
+              <div class="testimonial-role">Architecture · UAUIM Bucharest</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal reveal-delay-2">
+          <div class="testimonial-rating" style="color:var(--color-accent);">★★★★★</div>
+          <p style="margin-top:0.8rem;font-style:italic;">"I'm a parent. They explained everything to me — costs, timeline, what would happen if something went wrong. They earned our trust. My son is now thriving in Cluj."</p>
+          <div style="margin-top:1.4rem;display:flex;gap:1rem;align-items:center;">
+            <div class="testimonial-avatar" style="background-image:url('josephkaranja.png');"></div>
+            <div>
+              <div class="testimonial-name">Mr. Joseph Karanja</div>
+              <div class="testimonial-role">Parent · Nairobi</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div class="testimonial-rating" style="color:var(--color-accent);">★★★★★</div>
+          <p style="margin-top:0.8rem;font-style:italic;">"I came in for the Essential package and ended up with the Complete one — the airport pickup alone was worth it. I landed in a foreign country and felt at home immediately."</p>
+          <div style="margin-top:1.4rem;display:flex;gap:1rem;align-items:center;">
+            <div class="testimonial-avatar" style="background-image:url('peterkibet.png');"></div>
+            <div>
+              <div class="testimonial-name">Peter Kibet</div>
+              <div class="testimonial-role">Mechanical Engineering · UTCN Cluj</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal reveal-delay-1">
+          <div class="testimonial-rating" style="color:var(--color-accent);">★★★★★</div>
+          <p style="margin-top:0.8rem;font-style:italic;">"I was placed at a university I had never heard of in Iași. Today I have classmates from 15 different countries and an internship lined up for the summer."</p>
+          <div style="margin-top:1.4rem;display:flex;gap:1rem;align-items:center;">
+            <div class="testimonial-avatar" style="background-image:url('janemumbi.png');"></div>
+            <div>
+              <div class="testimonial-name">Jane Mumbi</div>
+              <div class="testimonial-role">International Business · UAIC Iași</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal reveal-delay-2">
+          <div class="testimonial-rating" style="color:var(--color-accent);">★★★★★</div>
+          <p style="margin-top:0.8rem;font-style:italic;">"As a Muslim student, I was worried about food and religious life. The team connected me with the Kenyan community in Bucharest before I even left Nairobi. It made all the difference."</p>
+          <div style="margin-top:1.4rem;display:flex;gap:1rem;align-items:center;">
+            <div class="testimonial-avatar" style="background-image:url('halimayusuf.png');"></div>
+            <div>
+              <div class="testimonial-name">Halima Yusuf</div>
+              <div class="testimonial-role">Public Health · UMF Bucharest</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats / Trust -->
+  <section class="section-primary">
+    <div class="container">
+      <div class="text-center reveal">
+        <h2 class="section-title">The numbers <span style="color:var(--color-accent);">behind the stories</span></h2>
+      </div>
+      <div class="stats-row">
+        <div class="stat-item reveal"><span class="num" data-count="4.9">0</span><span class="lbl">Average rating ★</span></div>
+        <div class="stat-item reveal reveal-delay-1"><span class="num" data-count="500" data-suffix="+">0</span><span class="lbl">Students placed</span></div>
+        <div class="stat-item reveal reveal-delay-2"><span class="num" data-count="98" data-suffix="%">0</span><span class="lbl">Would recommend us</span></div>
+        <div class="stat-item reveal reveal-delay-3"><span class="num" data-count="100" data-suffix="%">0</span><span class="lbl">Honest reviews</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-white">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <h2>Could your story be next?</h2>
+        <p>Book a free consultation to find out where your KCSE grades can take you in Romania.</p>
+        <a href="contact.html" class="btn btn-primary">Start Your Journey</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo"><span class="logo-mark"></span> Study in Romania</div>
+          <p>The trusted partner for Kenyan students seeking world-class, affordable EU education in Romania.</p>
+          <div class="social-icons"><a href="#">f</a><a href="#">t</a><a href="#">i</a><a href="#">in</a></div>
+        </div>
+        <div><h4>Quick Links</h4><ul>
+          <li><a href="about.html">About Us</a></li><li><a href="universities.html">Universities</a></li>
+          <li><a href="services.html">Services</a></li><li><a href="process.html">Application Process</a></li>
+        </ul></div>
+        <div><h4>Resources</h4><ul>
+          <li><a href="student-life.html">Student Life</a></li><li><a href="testimonials.html">Testimonials</a></li>
+          <li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li>
+        </ul></div>
+        <div>
+          <h4>Stay in the loop</h4>
+          <p>Monthly intake updates and scholarship deadlines.</p>
+          <form class="newsletter-form" novalidate><input type="email" placeholder="Your email" required /><button type="submit">Join</button></form>
+          <p style="margin-top:1rem;font-size:0.85rem;">📧 hello@studyinromania.co.ke<br>📱 +254 700 000 000</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span class="js-year">2026</span> Study in Romania Consultancy. All rights reserved.</div>
+        <div><a href="#">Privacy</a> · <a href="#">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/254700000000" class="whatsapp-float" aria-label="WhatsApp">💬</a>
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
